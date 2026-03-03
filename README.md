@@ -16,7 +16,7 @@ São Paulo, SP • Brasil
 ---
 
 ## 👨 Sobre mim
-Sou **Machine Learning Engineer** com **mais de 6 anos de experiência** no desenvolvimento e operacionalização de soluções de **Inteligência Artificial em ambientes de produção**, com foco em **engenharia de ML, MLOps e IA Generativa**.
+Sou desenvolvedor de **Machine Learning Engineer** com **mais de 6 anos de experiência** no desenvolvimento e operacionalização de soluções de **Inteligência Artificial em ambientes de produção**, com foco em **engenharia de ML, MLOps e IA Generativa**.
 
 Minha atuação está concentrada na construção de **plataformas de Machine Learning escaláveis**, incluindo **pipelines de dados e modelos, infraestrutura de MLOps, APIs de inferência e arquiteturas de IA distribuídas em cloud**.
 
